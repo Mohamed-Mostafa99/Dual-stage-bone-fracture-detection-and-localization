@@ -1,0 +1,12 @@
+# Ignore large model weights (>100MB GitHub limit)
+models/
+*.keras
+*.pt
+*.h5
+
+# Python & virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
